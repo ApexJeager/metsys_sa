@@ -1,0 +1,6 @@
+{
+  "name": "Rapport Astronautes",
+  "description": "Plateforme centralisée de suivi, scoring et progression de rang pour le programme de ministère d'enfants ASBF Astronautes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
